@@ -17,6 +17,7 @@ Non standard python modules:
 - Numpy
 - Scipy
 
+If you already have the [CryoDyna](https://github.com/Qmi3/CryoDyna.git) environment installed, you can use it directly and do not need to create a new environment.
 
 ## Usage
 We use the arm domain of the yeast spliceosomal U4/U6·U5 tri-snRNP (PDB ID: 5GAN) as an example to illustrate the usage.
